@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <!-- данные сайта: main.js → SITE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="">
+  <meta name="theme-color" content="#080a09">
+  <meta name="description" content="">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="hero.jpg">
+  <title>Портфолио</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080a09'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Inter,Segoe UI,sans-serif' font-size='19' font-weight='700' fill='%237ee0c1'%3E%D0%90%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-head">
+    <div class="wrap head-in">
+      <a class="wordmark" href="#top" aria-label="На главную"><span data-site="name"></span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#works">Работы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#process">Процесс</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a class="btn btn--accent btn--sm" href="#contact">Написать</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-wrap">
+        <div class="meta-row" aria-hidden="true">
+          <span class="meta-end">v. 2026.1</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="label" data-site="role"></p>
+            <h1 class="hero-title" id="hero-title">
+              <span class="line">Интерфейсы,</span>
+              <span class="line">с характером.</span>
+            </h1>
+            <p class="hero-sub">Сайты, PWA и игровые экраны — от первой схемы до проверки в браузере. Спокойно, быстро и без библиотек ради галочки.</p>
+            <div class="hero-actions">
+              <a class="btn btn--accent" href="#works">Смотреть работы</a>
+              <a class="btn btn--ghost" href="#contact">Обсудить проект</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" id="hero-visual">
+            <div class="stage">
+              <div class="glow"></div>
+              <div class="stage-grid"></div>
+              <svg class="rings" viewBox="0 0 600 600" fill="none" aria-hidden="true" focusable="false">
+                <circle cx="300" cy="300" r="288" stroke="#f2f5f3" stroke-opacity=".05"></circle>
+                <circle cx="300" cy="300" r="232" stroke="#f2f5f3" stroke-opacity=".09"></circle>
+                <circle cx="300" cy="300" r="178" stroke="#7ee0c1" stroke-opacity=".16"></circle>
+              </svg>
+              <div class="torus">
+                <img src="hero.jpg" width="1152" height="864" alt="Хромированный тор с мятной подсветкой по краю на чёрном фоне" fetchpriority="high" decoding="async">
+              </div>
+            </div>
+
+            <div class="specs">
+              <span class="spec spec--tl"><span class="spec-text">Vanilla JS</span><span class="spec-line" aria-hidden="true"></span></span>
+              <span class="spec spec--tr"><span class="spec-line" aria-hidden="true"></span><span class="spec-text">Phaser 3</span></span>
+              <span class="spec spec--bl"><span class="spec-text">PWA</span><span class="spec-line" aria-hidden="true"></span></span>
+              <span class="spec spec--br"><span class="spec-line" aria-hidden="true"></span><span class="spec-text">Python</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="meta-row meta-row--bottom" aria-hidden="true">
+          <span data-site="city" hidden></span>
+          <span class="meta-end">2026</span>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <p class="stack"><span class="stack-label">Стек</span><span>Vanilla JS</span><span>Phaser 3</span><span>Service Worker</span><span>Canvas</span><span>Web Audio</span><span>Python</span><span>FastAPI</span></p>
+      </div>
+    </section>
+
+    <section class="section" id="works" aria-labelledby="works-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="label">01 / Работы</p>
+          <h2 class="sec-title" id="works-title">Четыре проекта, четыре разных режима.</h2>
+          <p class="sec-lead">Ниже — интерфейсы, игры и офлайн-приложения. Коротко о задаче и решении.</p>
+        </div>
+
+        <div class="cases" data-stagger></div>
+      </div>
+    </section>
+
+    <section class="section" id="what" aria-labelledby="what-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="label">02 / Компетенции</p>
+          <h2 class="sec-title" id="what-title">Что делаю</h2>
+          <p class="sec-lead">Беру задачи, где интерфейс нужно не только нарисовать, но и довести до рабочего состояния. Четыре направления, в которых работаю чаще всего.</p>
+        </div>
+
+        <div class="caps" data-stagger>
+          <article class="cap reveal">
+            <p class="cap-num">01</p>
+            <h3 class="cap-title">Интерфейсы и дизайн-системы</h3>
+            <p class="cap-text">Собираю страницы на сетке: типографика, состояния, адаптив. Токены и компоненты описываю сразу в коде, без тяжёлых конструкторов.</p>
+          </article>
+          <article class="cap reveal">
+            <p class="cap-num">02</p>
+            <h3 class="cap-title">Игровые экраны</h3>
+            <p class="cap-text">HUD, меню, инвентарь и настройки на Phaser 3. Слежу, чтобы интерфейс не мешал игре и одинаково работал с клавиатуры и геймпада.</p>
+          </article>
+          <article class="cap reveal">
+            <p class="cap-num">03</p>
+            <h3 class="cap-title">PWA и офлайн</h3>
+            <p class="cap-text">Установка, service worker, кэш и push. Приложение открывается быстро даже в метро, а обновления не ломают сохранённые данные.</p>
+          </article>
+          <article class="cap reveal">
+            <p class="cap-num">04</p>
+            <h3 class="cap-title">Интеграции на Python</h3>
+            <p class="cap-text">API на FastAPI, разбор данных и автоматизация отчётов. Связываю интерфейс с тем, что уже работает в компании.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="label">03 / Процесс</p>
+          <h2 class="sec-title" id="process-title">Четыре шага без сюрпризов.</h2>
+          <p class="sec-lead">Процесс одинаковый для лендинга и для игры: сначала договориться о смысле, потом собирать. Так меньше правок и больше предсказуемости.</p>
+        </div>
+
+        <ol class="steps" data-stagger>
+          <li class="step reveal">
+            <p class="step-num">01</p>
+            <h3>Разговор</h3>
+            <p>Обсуждаем задачу, пользователей и ограничения. На выходе — короткое резюме и список открытых вопросов.</p>
+          </li>
+          <li class="step reveal">
+            <p class="step-num">02</p>
+            <h3>Каркас</h3>
+            <p>Прототип, тексты и структура. Проверяем сценарии до того, как появляется визуальный слой и спор о цвете кнопки.</p>
+          </li>
+          <li class="step reveal">
+            <p class="step-num">03</p>
+            <h3>Сборка</h3>
+            <p>Верстаю, подключаю логику, проверяю доступность и скорость. Показываю промежуточные состояния, а не только финал.</p>
+          </li>
+          <li class="step reveal">
+            <p class="step-num">04</p>
+            <h3>Передача</h3>
+            <p>Код с комментариями, документация и поддержка после запуска. Дальше — по договорённости.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="label">04 / Обо мне</p>
+            <h2 class="sec-title" id="about-title">Спокойный подход к быстрым интерфейсам.</h2>
+            <p data-site="about"></p>
+          </div>
+          <div class="portrait reveal" data-site="portrait">
+            <img class="portrait-img" alt="" hidden>
+            <span class="portrait-mark" role="img" aria-label=""></span>
+            <span class="portrait-cap">портрет</span>
+          </div>
+          <dl class="facts reveal" data-site="facts"></dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <p class="label">05 / Контакты</p>
+            <h2 class="sec-title" id="contact-title">Обсудим проект?</h2>
+            <p>Расскажите в двух словах, что нужно сделать. Отвечаю в течение рабочего дня, обычно быстрее. Если задача не моя — подскажу, к кому пойти.</p>
+            <p class="contact-links" data-site="contacts" hidden></p>
+          </div>
+
+          <div class="form-panel reveal">
+            <form id="contact-form" novalidate>
+              <div class="field">
+                <label for="name">Как вас зовут</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Имя" aria-describedby="name-error">
+                <p class="field-error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="contact">Контакт для ответа</label>
+                <input id="contact" name="contact" type="text" autocomplete="email" placeholder="Почта или @telegram" aria-describedby="contact-error">
+                <p class="field-error" id="contact-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="task">Задача</label>
+                <textarea id="task" name="task" rows="3" placeholder="Коротко: что делаем, для кого и к какому сроку" aria-describedby="task-error"></textarea>
+                <p class="field-error" id="task-error" aria-live="polite"></p>
+              </div>
+              <button class="btn btn--accent btn--full" type="submit">Отправить</button>
+              <p class="form-note">Форма работает локально: данные остаются в браузере и никуда не уходят.</p>
+            </form>
+
+            <div class="form-success" id="form-success" hidden tabindex="-1">
+              <p class="success-mark" aria-hidden="true">Готово</p>
+              <p class="success-text">Спасибо. Данные остались в браузере — форма ничего не отправляет.</p>
+              <button class="btn btn--ghost" type="button" id="form-reset">Заполнить снова</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-in">
+      <p><span data-site="name"></span> — интерфейсы и игры</p>
+      <p class="foot-muted">© <span data-site="name"></span>, 2026 · сделано без библиотек</p>
+    </div>
+  </footer>
+</body>
+</html>
